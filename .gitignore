@@ -32,8 +32,14 @@ local.properties
 .apt_generated/
 .apt_generated_tests/
 
-# Avoid ignoring Maven wrapper jar file (.jar files are usually ignored)
-!/.mvn/wrapper/maven-wrapper.jar
+#################
+## Gradle
+#################
+
+.gradle/
+build/
+.kotlin/
+!gradle/wrapper/gradle-wrapper.jar
 
 # External tool builders
 .externalToolBuilders/

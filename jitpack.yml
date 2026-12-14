@@ -1,6 +1,5 @@
 jdk:
-  - openjdk21
-before_install:
-  - sdk install maven
+  - openjdk8
 install:
-  - mvn clean install -Dmaven.javadoc.skip=true -DskipTests
+  - chmod +x ./gradlew
+  - ./gradlew clean publishToMavenLocal -x test
